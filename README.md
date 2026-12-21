@@ -188,7 +188,3 @@ README.
   BJT) to check consistency of the extracted bandgap.
 - Propagate the DS18B20 and ADC measurement uncertainties into a formal
   error bar on the final Eg estimate.
-
-## License
-
-MIT -- see LICENSE.
