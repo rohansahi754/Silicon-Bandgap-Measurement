@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+plots/
+data/bandgap_run_*.csv
+.DS_Store
